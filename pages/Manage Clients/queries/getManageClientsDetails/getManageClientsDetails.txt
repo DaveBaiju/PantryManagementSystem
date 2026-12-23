@@ -7,7 +7,14 @@ no_children,
 iowa,
 eligibility,
 snap,
-free_lunches
+free_lunches,
+gender,
+ethnicity,
+city,
+disabled,
+single_parent,
+gfp,
+female_head
 
 FROM clients
 WHERE client_id = {{selManageClient.selectedOptionValue}};

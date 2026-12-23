@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "INSERT INTO clients (\n\tregistration_date,\n\tfirst_name,\n\tlast_name,\n\tno_fam,\n\tno_children,\n\tiowa,\n\teligibility,\n\tsnap,\n\tfree_lunches\n)\nVALUES (\n\t{{dpRegistrationDate.selectedDate}},\n\t{{inpFirstName.text}},\n\t{{inpLastName.text}},\n\t{{inpNoFamily.value}},\n\t{{inpNoChildren.value}},\n\t{{radIowa.selectedOptionValue === \"true\"}},\n\t{{radEligibility.selectedOptionValue === \"true\"}},\n\t{{radSNAP.selectedOptionValue === \"true\"}},\n\t{{radFreeLunches.selectedOptionValue === \"true\"}}\n)",
+      "body": "INSERT INTO clients (\n\tregistration_date,\n\tfirst_name,\n\tlast_name,\n\tno_fam,\n\tno_children,\n\tiowa,\n\teligibility,\n\tsnap,\n\tfree_lunches,\n\tgender,\n\tethnicity,\n\tcity,\n\tdisabled,\n\tsingle_parent,\n\tgfp,\n\tfemale_head\n)\nVALUES (\n\t{{dpRegistrationDate.selectedDate}},\n\t{{inpFirstName.text}},\n\t{{inpLastName.text}},\n\t{{inpNoFamily.value}},\n\t{{inpNoChildren.value}},\n\t{{radIowa.selectedOptionValue === \"true\"}},\n\t{{radEligibility.selectedOptionValue === \"true\"}},\n\t{{radSNAP.selectedOptionValue === \"true\"}},\n\t{{radFreeLunches.selectedOptionValue === \"true\"}},\n\t{{selGender.selectedOptionValue}},\n\t{{selEthnicity.selectedOptionValue}},\n\t{{selLocation.selectedOptionValue}},\n\t{{radDisability.selectedOptionValue === \"true\"}},\n\t{{radSingleParent.selectedOptionValue === \"true\"}},\n\t{{radGFP.selectedOptionValue === \"true\"}},\n\t{{radSingleParent.selectedOptionValue === \"true\" && radFemHead.selectedOptionValue ? radFemHead.selectedOptionValue === \"true\":null}}\n)",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

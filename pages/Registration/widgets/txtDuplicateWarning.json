@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 44,
+  "bottomRow": 45,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -38,7 +38,7 @@
   "mobileRightColumn": 48,
   "mobileTopRow": 24,
   "needsErrorInfo": false,
-  "originalBottomRow": 44,
+  "originalBottomRow": 45,
   "originalTopRow": 40,
   "overflow": "NONE",
   "parentColumnSpace": 12.90625,

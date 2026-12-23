@@ -1,0 +1,61 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "1.5rem",
+  "bottomRow": 75,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => ( getManageClientsDetails.data?.[0]?.ethnicity ?? \"\"))(selManageEthnicity.options, selManageEthnicity.serverSideFiltering) }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "umkibz4f0o",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Ethnicity",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 29,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 75,
+  "mobileLeftColumn": 29,
+  "mobileRightColumn": 49,
+  "mobileTopRow": 68,
+  "needsErrorInfo": false,
+  "optionLabel": "ethnicity",
+  "optionValue": "code",
+  "originalBottomRow": 75,
+  "originalTopRow": 68,
+  "parentColumnSpace": 13.0625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 49,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"ethnicity\": \"Hispanic\",\n    \"code\": \"Hispanic\"\n  },\n  {\n    \"ethnicity\": \"White\",\n    \"code\": \"White\"\n  },\n  {\n    \"ethnicity\": \"Black\",\n    \"code\": \"Black\"\n  },\n\t{\n    \"ethnicity\": \"Asian\",\n    \"code\": \"Asian\"\n  },\n\t{\n\t\t\"ethnicity\": \"Native American/Alaskan\",\n\t\t\"code\": \"Native American/Alaskan\"\n\t},\n\t{\n\t\t\"ethnicity\": \"Mixed\",\n\t\t\"code\": \"Mixed\"\n\t}\n]",
+  "topRow": 68,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "jzyrzj7c1s",
+  "widgetName": "selManageEthnicity"
+}

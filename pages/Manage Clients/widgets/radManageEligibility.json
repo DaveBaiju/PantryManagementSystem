@@ -4,7 +4,7 @@
   "animateLoading": true,
   "bottomRow": 60,
   "boxShadow": "none",
-  "defaultOptionValue": "{{getManageClientsDetails.data[0]?.eligibility === true ? \"true\":\"false\"}}",
+  "defaultOptionValue": "{{getManageClientsDetails.data?.[0]?.eligibility?.toString() ?? \"\" }}",
   "dynamicBindingPathList": [
     {
       "key": "defaultOptionValue"
@@ -29,7 +29,7 @@
   "labelPosition": "Top",
   "labelTextSize": "0.875rem",
   "labelWidth": 5,
-  "leftColumn": 30,
+  "leftColumn": 29,
   "maxDynamicHeight": 9000,
   "minDynamicHeight": 4,
   "mobileBottomRow": 41,
@@ -44,7 +44,7 @@
   "parentId": "0",
   "parentRowSpace": 10,
   "renderMode": "CANVAS",
-  "rightColumn": 50,
+  "rightColumn": 49,
   "topRow": 54,
   "type": "RADIO_GROUP_WIDGET",
   "version": 1,

@@ -1,7 +1,7 @@
 {
   "animateLoading": true,
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
-  "bottomRow": 79,
+  "bottomRow": 110,
   "dynamicBindingPathList": [
     {
       "key": "truncateButtonColor"
@@ -38,8 +38,8 @@
   "mobileRightColumn": 24,
   "mobileTopRow": 63,
   "needsErrorInfo": false,
-  "originalBottomRow": 79,
-  "originalTopRow": 75,
+  "originalBottomRow": 110,
+  "originalTopRow": 106,
   "overflow": "NONE",
   "parentColumnSpace": 12.90625,
   "parentId": "0",
@@ -51,7 +51,7 @@
   "text": "Visit History",
   "textAlign": "LEFT",
   "textColor": "#231F20",
-  "topRow": 75,
+  "topRow": 106,
   "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
   "type": "TEXT_WIDGET",
   "version": 1,

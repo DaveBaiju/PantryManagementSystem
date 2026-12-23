@@ -25,7 +25,7 @@
     }
   ],
   "isDefaultClickDisabled": true,
-  "isDisabled": "{{\n\t!inpFirstName.text.trim() || !inpLastName.text.trim() || !inpNoFamily.value || !inpNoChildren.isValid || inpNoFamily.value <= inpNoChildren.value || radIowa.selectedOptionValue === \"\" || radEligibility.selectedOptionValue === \"\"|| radSNAP.selectedOptionValue === \"\" || radFreeLunches.selectedOptionValue === \"\" || checkExistingClients.data.length > 0 && !chkConfirmDifferentClient.isChecked\n}}",
+  "isDisabled": "{{\n\t!inpFirstName.text.trim() || !inpLastName.text.trim() || !inpNoFamily.value || !inpNoChildren.isValid || inpNoFamily.value <= inpNoChildren.value || radIowa.selectedOptionValue === \"\" || radEligibility.selectedOptionValue === \"\"|| radSNAP.selectedOptionValue === \"\" || radFreeLunches.selectedOptionValue === \"\" || !selGender.selectedOptionValue || !selEthnicity.selectedOptionValue || !selLocation.selectedOptionValue || radDisability.selectedOptionValue === \"\" || radGFP.selectedOptionValue === \"\" || radSingleParent.selectedOptionValue === \"\" || (radSingleParent.selectedOptionValue === true && radFemHead.selectedOptionValue === \"\") ||checkExistingClients.data.length > 0 && !chkConfirmDifferentClient.isChecked\n}}",
   "isLoading": false,
   "isVisible": true,
   "key": "m5aw5hsmet",
@@ -36,7 +36,7 @@
   "mobileRightColumn": 38,
   "mobileTopRow": 49,
   "needsErrorInfo": false,
-  "onClick": "{{registerClient.run().then(() => {\n  showAlert('Registered Successfully', 'success');\n  resetWidget(\"inpFirstName\", true);\n  resetWidget(\"inpLastName\", true);\n  resetWidget(\"inpNoChildren\", true);\n  resetWidget(\"inpNoFamily\", true);\n  resetWidget(\"radEligibility\", true);\n  resetWidget(\"radFreeLunches\", true);\n  resetWidget(\"radIowa\", true);\n  resetWidget(\"radSNAP\", true);\n  resetWidget(\"chkConfirmDifferentClient\", true);\n});}}",
+  "onClick": "{{registerClient.run().then(() => {\n  showAlert('Registered Successfully', 'success');\n  resetWidget(\"inpFirstName\", true);\n  resetWidget(\"inpLastName\", true);\n  resetWidget(\"inpNoChildren\", true);\n  resetWidget(\"inpNoFamily\", true);\n  resetWidget(\"radEligibility\", true);\n  resetWidget(\"radFreeLunches\", true);\n  resetWidget(\"radIowa\", true);\n  resetWidget(\"radSNAP\", true);\n  resetWidget(\"selGender\", true);\n  resetWidget(\"selEthnicity\", true);\n  resetWidget(\"selLocation\", true);\n  resetWidget(\"radDisability\", true);\n  resetWidget(\"radGFP\", true);\n  resetWidget(\"radSingleParent\", true);\n  resetWidget(\"radFemHead\", true);\n  resetWidget(\"chkConfirmDifferentClient\", true);\n});}}",
   "originalBottomRow": 30,
   "originalTopRow": 26,
   "parentColumnSpace": 12.90625,

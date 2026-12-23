@@ -7,7 +7,14 @@ INSERT INTO clients (
 	iowa,
 	eligibility,
 	snap,
-	free_lunches
+	free_lunches,
+	gender,
+	ethnicity,
+	city,
+	disabled,
+	single_parent,
+	gfp,
+	female_head
 )
 VALUES (
 	{{dpRegistrationDate.selectedDate}},
@@ -18,5 +25,12 @@ VALUES (
 	{{radIowa.selectedOptionValue === "true"}},
 	{{radEligibility.selectedOptionValue === "true"}},
 	{{radSNAP.selectedOptionValue === "true"}},
-	{{radFreeLunches.selectedOptionValue === "true"}}
+	{{radFreeLunches.selectedOptionValue === "true"}},
+	{{selGender.selectedOptionValue}},
+	{{selEthnicity.selectedOptionValue}},
+	{{selLocation.selectedOptionValue}},
+	{{radDisability.selectedOptionValue === "true"}},
+	{{radSingleParent.selectedOptionValue === "true"}},
+	{{radGFP.selectedOptionValue === "true"}},
+	{{radSingleParent.selectedOptionValue === "true" && radFemHead.selectedOptionValue ? radFemHead.selectedOptionValue === "true":null}}
 )

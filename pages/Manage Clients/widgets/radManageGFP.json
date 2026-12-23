@@ -1,0 +1,53 @@
+{
+  "accentColor": "#be185d",
+  "alignment": "left",
+  "animateLoading": true,
+  "bottomRow": 97,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{getManageClientsDetails.data?.[0]?.gfp?.toString() ?? \"\"}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "s7hfxjoig0",
+  "label": "Global Food Project",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 8,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 97,
+  "mobileLeftColumn": 8,
+  "mobileRightColumn": 28,
+  "mobileTopRow": 91,
+  "needsErrorInfo": false,
+  "options": "[\n  {\n    \"label\": \"Yes\",\n    \"value\": \"true\"\n  },\n  {\n    \"label\": \"No\",\n    \"value\": \"false\"\n  }\n]",
+  "originalBottomRow": 97,
+  "originalTopRow": 91,
+  "parentColumnSpace": 13.046875,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 28,
+  "topRow": 91,
+  "type": "RADIO_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "wx4rl99rxh",
+  "widgetName": "radManageGFP"
+}

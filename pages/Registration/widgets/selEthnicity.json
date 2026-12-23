@@ -1,0 +1,58 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "1.5rem",
+  "bottomRow": 80,
+  "boxShadow": "none",
+  "defaultOptionValue": "GREEN",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "umkibz4f0o",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Ethnicity",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 28,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 75,
+  "mobileLeftColumn": 29,
+  "mobileRightColumn": 49,
+  "mobileTopRow": 68,
+  "needsErrorInfo": false,
+  "optionLabel": "ethnicity",
+  "optionValue": "code",
+  "originalBottomRow": 80,
+  "originalTopRow": 73,
+  "parentColumnSpace": 13.0625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 48,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"ethnicity\": \"Hispanic\",\n    \"code\": \"Hispanic\"\n  },\n  {\n    \"ethnicity\": \"White\",\n    \"code\": \"White\"\n  },\n  {\n    \"ethnicity\": \"Black\",\n    \"code\": \"Black\"\n  },\n\t{\n    \"ethnicity\": \"Asian\",\n    \"code\": \"Asian\"\n  },\n\t{\n\t\t\"ethnicity\": \"Native American/Alaskan\",\n\t\t\"code\": \"Native American/Alaskan\"\n\t},\n\t{\n\t\t\"ethnicity\": \"Mixed\",\n\t\t\"code\": \"Mixed\"\n\t}\n]",
+  "topRow": 73,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "qw0lvx3mpm",
+  "widgetName": "selEthnicity"
+}

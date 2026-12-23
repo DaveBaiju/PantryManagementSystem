@@ -1,0 +1,53 @@
+{
+  "accentColor": "#be185d",
+  "alignment": "left",
+  "animateLoading": true,
+  "bottomRow": 90,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{getManageClientsDetails.data?.[0]?.female_head?.toString() ?? \"\"}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "s7hfxjoig0",
+  "label": "Female Head of Household",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 29,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 90,
+  "mobileLeftColumn": 29,
+  "mobileRightColumn": 49,
+  "mobileTopRow": 84,
+  "needsErrorInfo": false,
+  "options": "[\n  {\n    \"label\": \"Yes\",\n    \"value\": \"true\"\n  },\n  {\n    \"label\": \"No\",\n    \"value\": \"false\"\n  }\n]",
+  "originalBottomRow": 90,
+  "originalTopRow": 84,
+  "parentColumnSpace": 13.046875,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 49,
+  "topRow": 84,
+  "type": "RADIO_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "cgl472vj8c",
+  "widgetName": "radManageFemHead"
+}

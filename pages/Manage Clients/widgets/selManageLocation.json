@@ -1,0 +1,61 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "1.5rem",
+  "bottomRow": 83,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => ( getManageClientsDetails.data?.[0]?.city ?? \"\"))(selManageLocation.options, selManageLocation.serverSideFiltering) }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "umkibz4f0o",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Location",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 8,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 83,
+  "mobileLeftColumn": 8,
+  "mobileRightColumn": 28,
+  "mobileTopRow": 76,
+  "needsErrorInfo": false,
+  "optionLabel": "location",
+  "optionValue": "code",
+  "originalBottomRow": 83,
+  "originalTopRow": 76,
+  "parentColumnSpace": 13.0625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 28,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"location\": \"Iowa City\",\n    \"code\": \"Iowa City\"\n  },\n  {\n    \"location\": \"Coralville\",\n    \"code\": \"Coralville\"\n  },\n  {\n    \"location\": \"North Liberty\",\n    \"code\": \"North Liberty\"\n  },\n\t{\n    \"location\": \"Tiffin\",\n    \"code\": \"Tiffin\"\n  },\n\t{\n    \"location\": \"Solon\",\n    \"code\": \"Solon\"\n  },\n\t{\n    \"location\": \"Lone Tree\",\n    \"code\": \"Lone Tree\"\n  },\n\t{\n    \"location\": \"Hills\",\n    \"code\": \"Hills\"\n  },\n\t{\n    \"location\": \"Swisher\",\n    \"code\": \"Swisher\"\n  },\n\t{\n    \"location\": \"Shueyville\",\n    \"code\": \"Shueyville\"\n  },\n\t{\n    \"location\": \"Oxford\",\n    \"code\": \"Oxford\"\n  },\n\t{\n    \"location\": \"West Branch\",\n    \"code\": \"West Branch\"\n  },\n\t{\n    \"location\": \"Out of County\",\n    \"code\": \"Out of County\"\n  }\n]",
+  "topRow": 76,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "d4a8cchtc9",
+  "widgetName": "selManageLocation"
+}

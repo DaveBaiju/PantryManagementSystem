@@ -4,7 +4,7 @@
   "borderColor": "#E0DEDE",
   "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
   "borderWidth": "1",
-  "bottomRow": 104,
+  "bottomRow": 140,
   "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
   "cachedTableData": {},
   "canFreezeColumn": true,
@@ -80,6 +80,7 @@
       "key": "isVisible"
     }
   ],
+  "dynamicHeight": "FIXED",
   "dynamicPropertyPathList": [
     {
       "key": "tableData"
@@ -110,8 +111,8 @@
   "mobileRightColumn": 44,
   "mobileTopRow": 56,
   "needsErrorInfo": false,
-  "originalBottomRow": 104,
-  "originalTopRow": 76,
+  "originalBottomRow": 140,
+  "originalTopRow": 112,
   "parentColumnSpace": 12.90625,
   "parentId": "0",
   "parentRowSpace": 10,
@@ -278,7 +279,7 @@
   "searchKey": "",
   "tableData": "{{checkExistingClients.data}}",
   "textSize": "0.875rem",
-  "topRow": 76,
+  "topRow": 112,
   "totalRecordsCount": 0,
   "type": "TABLE_WIDGET_V2",
   "version": 2,

@@ -5,7 +5,7 @@
   "pluginType": "DB",
   "unpublishedAction": {
     "actionConfiguration": {
-      "body": "SELECT\nregistration_date,\nfirst_name,\nlast_name,\nno_fam,\nno_children,\niowa,\neligibility,\nsnap,\nfree_lunches\n\nFROM clients\nWHERE client_id = {{selManageClient.selectedOptionValue}};\n",
+      "body": "SELECT\nregistration_date,\nfirst_name,\nlast_name,\nno_fam,\nno_children,\niowa,\neligibility,\nsnap,\nfree_lunches,\ngender,\nethnicity,\ncity,\ndisabled,\nsingle_parent,\ngfp,\nfemale_head\n\nFROM clients\nWHERE client_id = {{selManageClient.selectedOptionValue}};\n",
       "encodeParamsToggle": true,
       "paginationType": "NONE",
       "pluginSpecifiedTemplates": [

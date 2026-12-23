@@ -7,5 +7,12 @@ SET
 	iowa = {{radManageIowa.selectedOptionValue === "true"}},
 	eligibility = {{radManageEligibility.selectedOptionValue === "true"}},
 	snap = {{radManageSNAP.selectedOptionValue === "true"}},
-	free_lunches = {{radManageFreeLunches.selectedOptionValue === "true"}}
+	free_lunches = {{radManageFreeLunches.selectedOptionValue === "true"}},
+	gender = {{selManageGender.selectedOptionValue}},
+	ethnicity = {{selManageEthnicity.selectedOptionValue}},
+	city = {{selManageLocation.selectedOptionValue}},
+	disabled = {{radManageDisability.selectedOptionValue === "true"}},
+	single_parent = {{radManageSingleParent.selectedOptionValue === "true"}},
+	gfp = {{radManageGFP.selectedOptionValue === "true"}},
+	female_head = {{(radManageSingleParent.selectedOptionValue === "true")?(radManageFemHead.selectedOptionValue === "true"):null}}
 WHERE client_id = {{selManageClient.selectedOptionValue}};

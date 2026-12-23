@@ -1,0 +1,53 @@
+{
+  "accentColor": "#be185d",
+  "alignment": "left",
+  "animateLoading": true,
+  "bottomRow": 90,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{getManageClientsDetails.data?.[0]?.disabled?.toString() ?? \"\"}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "options"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "w4e5n8v2la",
+  "label": "Disabled",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 8,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 83,
+  "mobileLeftColumn": 29,
+  "mobileRightColumn": 49,
+  "mobileTopRow": 77,
+  "needsErrorInfo": false,
+  "options": "[\n  {\n    \"label\": \"Yes\",\n    \"value\": \"true\"\n  },\n  {\n    \"label\": \"No\",\n    \"value\": \"false\"\n  }\n]",
+  "originalBottomRow": 90,
+  "originalTopRow": 84,
+  "parentColumnSpace": 13.0625,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 28,
+  "topRow": 84,
+  "type": "RADIO_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "5shgoqtbyv",
+  "widgetName": "radManageDisability"
+}
